@@ -195,6 +195,7 @@ namespace Tiny_Top_Down_Adventure
                 height = 22,
                 bounds = new Rectangle(350, 400, 48, 22)
             };
+            
 
 
             obstacles[2] = new Obstacle
